@@ -190,6 +190,8 @@ public class Calculator implements ActionListener{
     }
 	public static void main(String[] args) {
 		new Calculator();
+		new details();
+		// obj.display();
 	}
 	@Override
 	public void actionPerformed(ActionEvent e) {
